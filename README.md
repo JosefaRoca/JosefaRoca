@@ -1,4 +1,4 @@
-# Hola, soy [Josefa Roca Liberon]
+# Hola, soy Josefa Roca Liberon
 
 **Desarrollador Frontend en formación** enfocada en construir interfaces limpias, responsivas y funcionales. Actualmente perfeccionando mis habilidades en React, JavaScript moderno y diseño web.
 
