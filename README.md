@@ -24,19 +24,3 @@
 | **[Mi Lista de Deseos](https://github.com/JosefaRoca/MiListaDeDeseos)** | Aplicación web personal para gestionar ideas de regalos, tallas y reservas en tiempo real. | React, Vite, Tailwind CSS | [Código](https://github.com/JosefaRoca/MiListaDeDeseos) · [Demo en vivo](https://mi-lista-de-deseos-taupe.vercel.app/) |
 
 ---
-
-### Estadísticas de GitHub
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=github_dark&hide_border=true&count_private=true&locale=es" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=github_dark&hide_border=true&locale=es" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=github-dark-blue&hide_border=true&locale=es" />
-</div>
-
----
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-perfil)
-[![Correo](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
