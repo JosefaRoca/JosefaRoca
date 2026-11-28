@@ -21,7 +21,7 @@
 
 | Proyecto | Descripción | Tecnologías | Enlaces |
 | :--- | :--- | :--- | :--- |
-| **[Mi Lista de Deseos](https://github.com/TU_USUARIO/MiListaDeDeseos)** | Aplicación web personal para gestionar ideas de regalos, tallas y reservas en tiempo real. | React, Vite, Tailwind CSS | [Código](https://github.com/JosefaRoca/MiListaDeDeseos) · [Demo en vivo](https://mi-lista-de-deseos-taupe.vercel.app/) |
+| **[Mi Lista de Deseos](https://github.com/JosefaRoca/MiListaDeDeseos)** | Aplicación web personal para gestionar ideas de regalos, tallas y reservas en tiempo real. | React, Vite, Tailwind CSS | [Código](https://github.com/JosefaRoca/MiListaDeDeseos) · [Demo en vivo](https://mi-lista-de-deseos-taupe.vercel.app/) |
 
 ---
 
